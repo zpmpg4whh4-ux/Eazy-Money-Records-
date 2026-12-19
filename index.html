@@ -167,7 +167,7 @@ header{backdrop-filter:none;background:var(--bg)}
 </div></section>
 
 <section id="sello"><div class="wrap ab">
-<div class="rv"><span class="mono">02 / Sello</span><h2 style="margin:14px 0 24px">Independent<br>by nature</h2><p class="big">Sonidos propios. Ideas sin filtro. Artistas construyendo algo diferente.</p><p class="sm">Eazy Money Records es un sello independiente con sede en CDMX: una plataforma para compartir música, construir comunidad y abrir espacio a nuevas voces. No shortcuts. Built from the ground up.</p></div>
+<div class="rv"><span class="mono">02 / Sello</span><h2 style="margin:14px 0 24px">Independent<br>by nature</h2><p class="big">Sonidos propios. Ideas sin filtro. Artistas construyendo algo diferente.</p><p class="sm">Eazy Money Records es un sello independiente con sede en CDMX: una plataforma para compartir música, construir comunidad y abrir espacio a nuevas voces. No shortcuts. Built from the ground up. Eazy Money Recods, El Dinero Facil, O Como Quieras Llamarle</p></div>
 <ol class="tl rv">
 <li><span class="mono">Fines de 2025</span><h3>Los orígenes: VVS Sound</h3><p>El proyecto da sus primeros pasos bajo el nombre original de VVS Sound.</p></li>
 <li><span class="mono">Enero 2026</span><h3>Nace Eazy Money Records</h3><p>De la mano de @ibiwis.chk, el sello adopta su identidad.</p></li>
@@ -232,7 +232,7 @@ const fmt=f=>{if(!f)return'Fecha por anunciar';const p=f.split('-');return p[2]?
 const ext=(l,c='btn')=>l.map(x=>`<a class="${c}" href="${x[1]}" target="_blank" rel="noopener noreferrer">${x[0]} ↗</a>`).join('');
 const ini=n=>n.replace(/[^A-Za-z0-9]/g,'').slice(0,2).toUpperCase();
 $('yr').textContent=new Date().getFullYear();
-const tk=Array(5).fill('Independent by nature ✳ No shortcuts ✳ Built from the ground up ✳ Built with intention ✳').join(' ');$('tk').innerHTML=`<div>${tk}</div><div>${tk}</div>`;
+const tk=Array(5).fill('Eazy Money Records, El Dinero Fácil, O Como Quieras Llamarle ✳ Independent by nature ✳ No shortcuts ✳ Built from the ground up ✳ Built with intention ✳').join(' ');$('tk').innerHTML=`<div>${tk}</div><div>${tk}</div>`;
 
 // Roster
 $('ro').innerHTML=ARTISTAS.map((a,i)=>`<a class="ar rv" href="#artista-${a.id}" data-id="${a.id}" aria-label="Ver perfil de ${a.n}"><div class="ph">${ini(a.n)}${a.img?`<img src="${a.img}" alt="Retrato de ${a.n}" loading="lazy" onerror="this.remove()">`:''}<span class="n">0${i+1}</span></div><div class="t"><span class="mono">${a.rol}</span><h3>${a.n}</h3><p>${a.txt?a.txt.split('.')[0]+'.':'Perfil en construcción.'}</p></div></a>`).join('');

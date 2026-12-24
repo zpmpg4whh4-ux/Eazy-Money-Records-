@@ -13,11 +13,16 @@
 <meta property="og:description" content="Sello independiente. Escucha el roster, los lanzamientos y envía tu demo.">
 <meta property="og:url" content="https://zpmpg4whh4-ux.github.io/Eazy-Money-Records-/">
 <meta property="og:image" content="https://i.ibb.co/907TsVF/AF875-DFB-FA38-4-C28-873-F-EBE202-C606-CF.jpg">
+<meta property="og:image:alt" content="Logotipo de Eazy Money Records">
+<meta property="og:locale" content="es_MX">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Eazy Money Records">
+<meta name="twitter:description" content="Sello independiente de CDMX. Escucha el roster, los lanzamientos y envía tu demo.">
 <link rel="icon" href="https://i.ibb.co/907TsVF/AF875-DFB-FA38-4-C28-873-F-EBE202-C606-CF.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Eazy Money Records","description":"Sello musical independiente con sede en CDMX, México.","logo":"https://i.ibb.co/907TsVF/AF875-DFB-FA38-4-C28-873-F-EBE202-C606-CF.jpg","email":"eazymoneyrec@gmail.com","sameAs":["https://www.instagram.com/eazymoneyrecords_"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicEvent","name":"Eazy Money Fest Vol. 3","startDate":"2027-05-08T15:00:00-06:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Niza 66","address":{"@type":"PostalAddress","streetAddress":"Niza 66, Col. Juárez","addressLocality":"Ciudad de México","addressCountry":"MX"}},"url":"https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/","organizer":{"@type":"Organization","name":"Eazy Money Records"}}</script>
 <style>
 :root{color-scheme:dark;--bg:#0a0a0a;--g1:#141414;--g2:#1e1e1f;--g3:#3a3a3c;--g4:#8a8a8e;--g5:#c9c9cc;--w:#f4f4f2;--neon:#ff27c8;--d:"Anton","Impact",sans-serif;--m:"DM Mono",monospace;--b:"Inter",system-ui,sans-serif;--pad:clamp(18px,4vw,56px)}
 *{box-sizing:border-box;margin:0}
@@ -71,8 +76,6 @@ h2{font:400 clamp(2.6rem,8vw,6.5rem)/.9 var(--d);text-transform:uppercase}
 .ar .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--g2);display:grid;place-items:center;font:400 6rem var(--d);color:var(--g3)}
 .ar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1);transition:filter .5s,transform .6s}
 .ar:hover img{filter:none;transform:scale(1.04)}
-.ar:nth-child(2) .ph{aspect-ratio:1}.ar:nth-child(3) .ph{aspect-ratio:3/4}.ar:nth-child(5) .ph{aspect-ratio:1}
-.ar:nth-child(odd){margin-top:0}.ar:nth-child(even){margin-top:clamp(0px,3vw,36px)}
 .ar .n{position:absolute;top:10px;left:10px;z-index:1;background:var(--bg);padding:3px 7px;font:400 .66rem var(--m)}
 .ar .t{padding:16px}.ar h3{font:400 1.7rem/1 var(--d);text-transform:uppercase;margin:4px 0 8px;overflow-wrap:anywhere}
 .ar p{color:var(--g4);font-size:.85rem}
@@ -83,6 +86,7 @@ h2{font:400 clamp(2.6rem,8vw,6.5rem)/.9 var(--d);text-transform:uppercase}
 .rel .l{display:flex;flex-wrap:wrap;gap:8px;justify-content:end}
 .rel.next{border-left:3px solid var(--neon);padding-left:16px}
 .last{display:grid;grid-template-columns:96px 1fr auto;gap:22px;align-items:center;max-width:820px;margin-top:clamp(28px,4vw,48px);padding:16px;border:1px solid var(--g2);border-left:3px solid var(--neon);background:var(--g1)}
+.last .lt{font:400 clamp(1.4rem,3vw,2.2rem)/1 var(--d);text-transform:uppercase;margin:4px 0}
 .last h3{font:400 clamp(1.4rem,3vw,2.2rem)/1 var(--d);text-transform:uppercase;margin:4px 0}
 .last .l{display:flex;flex-wrap:wrap;gap:8px;justify-content:end}
 .last .mono a{text-decoration:none;border-bottom:1px solid var(--g3)}
@@ -134,35 +138,59 @@ header{backdrop-filter:none;background:var(--bg)}
 .rel{grid-template-columns:72px 1fr}.cv{width:72px}.rel .l{grid-column:2;justify-content:start}
 .last{grid-template-columns:72px 1fr}.last .l{grid-column:1/-1;justify-content:start}
 .evi{grid-template-columns:1fr}
-.ar:nth-child(even){margin-top:0}.roster{grid-template-columns:1fr 1fr;gap:10px}.ar .ph{aspect-ratio:4/5!important}
+.roster{grid-template-columns:1fr 1fr;gap:10px}.ar .ph{aspect-ratio:4/5!important}
 .ar h3{font-size:1.3rem}.pf .ph{aspect-ratio:4/3;font-size:5rem}}
-@media(max-width:520px){.roster{grid-template-columns:1fr}.cc{grid-template-columns:84px 1fr}.cc img{width:84px}h1 .o{-webkit-text-stroke-width:1.5px}}
+@media(max-width:520px){.roster{grid-template-columns:1fr}.ar .ph{aspect-ratio:1!important}.meta{display:flex;flex-wrap:wrap;gap:4px 18px}.cc{grid-template-columns:84px 1fr}.cc img{width:84px}h1 .o{-webkit-text-stroke-width:1.5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none}}
+
+/* ===== AUDITORÍA v3 ===== */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.eyebrow{margin-bottom:clamp(16px,3vw,28px)}
+.grp+.grp{margin-top:clamp(36px,5vw,64px)}
+.grp-t{margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--g2);color:var(--g5)}
+.tl .mono{color:var(--neon);font-weight:500}
+.tl li{padding-bottom:30px}
+.tl li+li{border-top:0}
+.tl h3{font-size:1.1rem}
+.cc h3 a{text-decoration:none}.cc h3 a:hover{color:var(--neon)}
+.cc .mono{display:block;margin-bottom:2px}
+.cc .btn{white-space:nowrap}
+.fest.next{border-color:#f615f4;margin-bottom:24px}
+.fest.next .logo-fest{display:grid;place-items:center;min-height:240px;border:1px dashed var(--g3)}
+.fest.next .logo-fest img{max-width:70%;height:auto}
+.f .err{display:none;margin-top:5px;color:#ffb3be;font-size:.82rem}
+.f.bad .err{display:block}.f.bad input,.f.bad textarea{border-color:#ff9090}
+#fm.er{padding:10px 12px;border:1px solid #ff9090;background:rgba(255,144,144,.07)}
+#fm:empty{display:none}
+.rel .cv,.last .cv{overflow:hidden}
+#rl:empty::before{content:"No hay lanzamientos en esta categoría.";color:var(--g4)}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
 <header><div class="wrap nav">
-<a class="logo" href="#inicio" aria-label="Eazy Money Records, inicio"><img src="https://i.ibb.co/907TsVF/AF875-DFB-FA38-4-C28-873-F-EBE202-C606-CF.jpg" alt="" width="34" height="34"><span>Eazy Money Records</span></a>
-<nav aria-label="Principal"><button id="mbtn" aria-expanded="false" aria-controls="menu">Menú</button>
+<a class="logo" href="#inicio" aria-label="Eazy Money Records, inicio"><img id="lg" src="https://i.ibb.co/907TsVF/AF875-DFB-FA38-4-C28-873-F-EBE202-C606-CF.jpg" alt="" width="34" height="34" onerror="this.style.display='none'"><span>Eazy Money Records</span></a>
+<nav aria-label="Principal"><button id="mbtn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
 <ul id="menu"><li><a href="#roster">Roster</a></li><li><a href="#lanzamientos">Lanzamientos</a></li><li><a href="#sello">Sello</a></li><li><a href="#eventos">Eventos</a></li><li><a href="#equipo">Equipo</a></li><li><a href="#demos">Demos</a></li></ul></nav>
 </div></header>
 <div class="bar mono"><div class="wrap"><span><b>Nuevo</b> · Ibiwisland EP — @ibiwis.chk · Ya disponible</span><a href="https://www.instagram.com/eazymoneyrecords_" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></div>
 <main id="main">
 <section class="hero" id="inicio" style="border:0;padding-bottom:40px"><div class="wrap">
+<p class="mono eyebrow">Sello musical independiente · CDMX</p>
 <div class="hero-grid"><h1 aria-label="Eazy Money Records"><span class="g" data-t="Eazy">Eazy</span><span>Money</span><span class="o">Records</span></h1>
 <div class="meta mono"><span>Independent sound</span><span>Est. 2026</span><span>CDMX / MX</span><span>&lt;3$</span></div></div>
 <p class="lead">Un espacio para sonidos propios, ideas sin filtro y artistas que están construyendo algo diferente.</p>
 <div class="btns"><a class="btn p" href="#roster">Ver roster ↘</a><a class="btn" href="#lanzamientos">Lanzamientos</a><a class="btn" href="#demos">Enviar demo</a></div>
 <div id="ult"></div>
 </div></section>
+<noscript><section style="padding:32px 0"><div class="wrap"><p class="mono" style="margin-bottom:12px">Esta página necesita JavaScript para mostrar el roster, los lanzamientos y el formulario de demos. Mientras tanto:</p><p class="btns"><a class="btn" href="https://open.spotify.com/artist/5ufve6sBmwqI10dD7fF6c7">@ibiwis.chk · Spotify</a><a class="btn" href="https://open.spotify.com/artist/0OORgu1s7MwAgfckt9znnm">@inzxmnia! · Spotify</a><a class="btn" href="https://open.spotify.com/artist/6IL62O9sdkBkwQ2k7Zyl1n">Kaitukei · Spotify</a><a class="btn" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/">Eazy Money Fest Vol. 3</a><a class="btn" href="https://www.instagram.com/eazymoneyrecords_">Instagram</a><a class="btn" href="mailto:eazymoneyrec@gmail.com">eazymoneyrec@gmail.com</a></p></div></section></noscript>
 <div class="tick" aria-hidden="true"><div class="tk mono" id="tk"></div></div>
 
-<section id="roster"><div class="wrap"><div class="sh"><h2 class="rv">Roster</h2><span class="mono">01 / Artistas</span></div><div class="roster" id="ro"></div></div></section>
+<section id="roster"><div class="wrap"><div class="sh"><h2 class="rv">Roster</h2><span class="mono">01 / Artistas</span></div><div id="ro"></div></div></section>
 
 <section id="lanzamientos"><div class="wrap"><div class="sh"><h2 class="rv">Lanzamientos</h2>
 <div class="ch" role="group" aria-label="Filtrar lanzamientos"><button aria-pressed="true" data-f="all">Todos</button><button aria-pressed="false" data-f="sencillo">Sencillos</button><button aria-pressed="false" data-f="largo">EPs y álbumes</button></div></div>
-<div class="rl" id="rl"></div>
+<div class="rl" id="rl" aria-live="polite"></div>
 <div class="sp"><button class="btn" id="spb">Cargar reproductores de Spotify</button><div class="gr" id="spg"></div></div>
 </div></section>
 
@@ -182,43 +210,44 @@ header{backdrop-filter:none;background:var(--bg)}
 </ol>
 </div></section>
 
-<section id="eventos"><div class="wrap"><div class="sh"><h2 class="rv">Eventos</h2><span class="mono">03 / Proyectos</span></div><div class="fest rv" id="vol3" style="margin-bottom:24px;border-color:#f615f4"><div><span class="mono">Eazy Money Fest Vol. 3 · Convocatoria abierta</span><h3>Sábado 8 de mayo de 2027</h3><p>3:00 p. m. · Niza 66, Col. Juárez, CDMX. Estamos recibiendo registros de artistas y el registro no tiene costo.</p><div class="btns"><a class="btn p" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/#participa" target="_blank" rel="noopener noreferrer">Quiero tocar ↗</a><a class="btn" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/" target="_blank" rel="noopener noreferrer">Ver la web del fest ↗</a><a class="btn" href="https://www.instagram.com/eazymoneyfest" target="_blank" rel="noopener noreferrer">@eazymoneyfest ↗</a></div></div><div class="igw" style="display:grid;place-items:center;min-height:240px"><img src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/logo.png" alt="Eazy Money Fest Vol. 3" width="260" height="264" style="max-width:70%;height:auto" loading="lazy" onerror="this.parentNode.style.display='none'"></div></div>
+<section id="eventos"><div class="wrap"><div class="sh"><h2 class="rv">Eventos</h2><span class="mono">03 / Proyectos</span></div><div class="fest next rv" id="vol3"><div><span class="mono">Eazy Money Fest Vol. 3 · Convocatoria abierta</span><h3><time datetime="2027-05-08T15:00:00-06:00">Sábado 8 de mayo de 2027</time></h3><p>3:00 p. m. · Niza 66, Col. Juárez, CDMX. Estamos recibiendo registros de artistas y el registro no tiene costo.</p><div class="btns"><a class="btn p" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/#registro" target="_blank" rel="noopener noreferrer">Quiero tocar ↗<span class="sr"> (abre la web del festival en otra pestaña)</span></a><a class="btn" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/" target="_blank" rel="noopener noreferrer">Ver la web del fest ↗<span class="sr"> (otra pestaña)</span></a><a class="btn" href="https://www.instagram.com/eazymoneyfest" target="_blank" rel="noopener noreferrer">@eazymoneyfest ↗<span class="sr"> (Instagram, otra pestaña)</span></a></div></div><div class="logo-fest"><img src="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/logo.png" alt="Eazy Money Fest Vol. 3" width="260" height="264" loading="lazy" decoding="async" onerror="this.parentNode.style.display='none'"></div></div>
 <div class="fest rv"><div><span class="mono">Eazy Money Fest · Última edición</span><h3>Revive la última edición</h3><p>Vuelve a la publicación oficial de la última edición de Eazy Money Fest.</p><div class="btns"><button class="btn p" id="igb">Ver publicación aquí</button><a class="btn" href="https://www.instagram.com/p/DekoGi7jlL-/" target="_blank" rel="noopener noreferrer">Abrir en Instagram ↗</a></div></div><div class="igw" id="igw"><span class="mono">Vista previa de Instagram</span></div></div>
-<h3 class="mono" style="margin:44px 0 16px">Próximos eventos</h3><div id="ev"></div></div></section>
+<h3 class="mono" id="evh" style="margin:44px 0 16px">Próximos eventos</h3><div id="ev"></div></div></section>
 
 <section id="equipo"><div class="wrap"><div class="sh"><h2 class="rv">Equipo</h2><span class="mono">04 / Créditos</span></div>
-<div class="cr">
-<article class="cc rv"><img src="https://i.ibb.co/FkKGKspJ/ED698336-4241-43-DA-A032-9047-C82-E9-D41.jpg" alt="@d3m.alt" width="110" height="110" loading="lazy"><div><h3>@d3m.alt</h3><p>Diseño y desarrollo web</p><a class="btn" href="https://www.instagram.com/d3m.alt" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></article>
-<article class="cc rv"><img src="https://i.ibb.co/gM4K3htq/5c07e44c-3f1e-4c8a-870a-b710b3070901.jpg" alt="@ibiwis.chk" width="110" height="110" loading="lazy"><div><h3>@ibiwis.chk</h3><p>Producción · Fundador</p><a class="btn" href="https://www.instagram.com/ibiwis.chk" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></article>
-<article class="cc rv"><img src="https://i.ibb.co/JRQqMhGQ/6517633a-aa11-4977-9312-36c29d47339b.jpg" alt="@tonyakayuk" width="110" height="110" loading="lazy"><div><h3>@tonyakayuk</h3><p>Manager</p><a class="btn" href="https://www.instagram.com/tonyakayuk" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></article>
-</div></div></section>
+<div id="eq"></div></div></section>
 
 <section id="demos" style="border:0"><div class="wrap dm">
 <div class="rv"><span class="mono">05 / Open submissions</span><h2 style="margin:14px 0 20px">Tu sonido.<br>Tu siguiente paso.</h2><p style="color:var(--g5);max-width:42ch">¿Tienes algo que debería escucharse? Mándanos tu demo con un enlace accesible. Para bookings, prensa y colaboraciones: <a href="mailto:eazymoneyrec@gmail.com" style="border-bottom:1px solid var(--neon)">eazymoneyrec@gmail.com</a>.</p></div>
 <form id="df" action="https://formspree.io/f/xaqgokvv" method="POST" novalidate>
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="no"><input type="hidden" name="_subject" value="Nueva demo — Eazy Money Records">
-<div class="f"><label for="n">Nombre o AKA</label><input id="n" name="nombre" autocomplete="nickname" required maxlength="100"></div>
-<div class="f"><label for="e">Correo</label><input id="e" type="email" name="email" autocomplete="email" required maxlength="160"></div>
+<div class="f"><label for="n">Nombre o AKA</label><input id="n" name="nombre" autocomplete="nickname" required maxlength="100" aria-describedby="e-n"><span class="err" id="e-n">Escribe tu nombre o aka.</span></div>
+<div class="f"><label for="e">Correo</label><input id="e" type="email" name="email" autocomplete="email" required maxlength="160" aria-describedby="e-e"><span class="err" id="e-e">Escribe un correo válido, por ejemplo nombre@correo.com.</span></div>
 <div class="f"><label for="g">Género o estilo (opcional)</label><input id="g" name="genero" maxlength="80"></div>
-<div class="f"><label for="l">Link a tu track</label><input id="l" name="demo_link" inputmode="url" placeholder="soundcloud.com/..." required maxlength="300"></div>
+<div class="f"><label for="l">Link a tu track</label><input id="l" name="demo_link" inputmode="url" placeholder="soundcloud.com/..." required maxlength="300" aria-describedby="e-l"><span class="err" id="e-l">Pon un link válido, por ejemplo soundcloud.com/tu-track.</span></div>
 <div class="f"><label for="m">Mensaje (opcional)</label><textarea id="m" name="mensaje" maxlength="600"></textarea></div>
-<button class="btn p" id="sb" type="submit">Enviar demo ↗</button><p id="fm" role="status" aria-live="polite"></p></form>
+<button class="btn p" id="sb" type="submit">Enviar demo ↗</button><p id="fm" role="status" aria-live="polite" tabindex="-1"></p></form>
 </div></section>
 </main>
 <footer class="mono"><div class="wrap"><span>© <span id="yr">2026</span> Eazy Money Records &lt;3$</span><span><a href="https://www.instagram.com/eazymoneyrecords_" target="_blank" rel="noopener noreferrer">Instagram</a><a href="mailto:eazymoneyrec@gmail.com">Contacto</a><a href="#inicio">Arriba ↑</a></span><span>Web by @d3m.alt</span></div></footer>
-<dialog id="pf" aria-label="Perfil de artista"><button class="x mono" id="px" aria-label="Cerrar">✕</button><div id="pb"></div></dialog>
+<dialog id="pf"><button class="x mono" id="px" type="button" aria-label="Cerrar perfil">✕</button><div id="pb"></div></dialog>
 
 <script>
 /* ===== DATOS: edita aquí para actualizar artistas, lanzamientos y eventos ===== */
 const IB='https://i.ibb.co/';
 const ARTISTAS=[
-{id:'ibiwis-chk',n:'@ibiwis.chk',rol:'Fundador · Producción',img:IB+'gM4K3htq/5c07e44c-3f1e-4c8a-870a-b710b3070901.jpg',txt:'Fundador del sello. En enero de 2026 el proyecto adopta la identidad de Eazy Money Records de su mano.',ig:'https://www.instagram.com/ibiwis.chk',links:[['Spotify','https://open.spotify.com/artist/5ufve6sBmwqI10dD7fF6c7'],['Apple Music','https://music.apple.com/mx/artist/ibiwis-chk/1763376591']]},
-{id:'inzxmnia',n:'@inzxmnia!',rol:'Artista',img:IB+'j7jQNKV/5d86e6c9-fac9-4899-a3f3-8244f3696802.jpg',txt:'Se une al sello entre febrero y marzo de 2026, aportando un sonido fresco.',ig:'https://www.instagram.com/muuulaaaaan',links:[['Spotify','https://open.spotify.com/artist/0OORgu1s7MwAgfckt9znnm'],['Apple Music','https://music.apple.com/mx/album/no-t-veo-single/6808378812']]},
-{id:'kaitukei',n:'Kaitukei',rol:'Artista',img:IB+'7xx4bbJP/kaikai.webp',txt:'Artista del roster. El 19 de noviembre de 2026 lanza su EP Efecto Secundario.',ig:'https://www.instagram.com/kaikai.luv',links:[['Spotify','https://open.spotify.com/artist/6IL62O9sdkBkwQ2k7Zyl1n']]},
-{id:'d3m-alt',n:'@d3m.alt',rol:'Diseño y desarrollo web',img:IB+'FkKGKspJ/ED698336-4241-43-DA-A032-9047-C82-E9-D41.jpg',txt:'Diseño y desarrollo web del sello.',ig:'https://www.instagram.com/d3m.alt'}];
+{id:'ibiwis-chk',grp:'fundador',n:'@ibiwis.chk',rol:'Fundador · Producción',img:IB+'gM4K3htq/5c07e44c-3f1e-4c8a-870a-b710b3070901.jpg',txt:'Fundador del sello. En enero de 2026 el proyecto adopta la identidad de Eazy Money Records de su mano.',ig:'https://www.instagram.com/ibiwis.chk',links:[['Spotify','https://open.spotify.com/artist/5ufve6sBmwqI10dD7fF6c7'],['Apple Music','https://music.apple.com/mx/artist/ibiwis-chk/1763376591']]},
+{id:'inzxmnia',grp:'artista',n:'@inzxmnia!',rol:'Artista',img:IB+'j7jQNKV/5d86e6c9-fac9-4899-a3f3-8244f3696802.jpg',txt:'Se une al sello entre febrero y marzo de 2026, aportando un sonido fresco.',ig:'https://www.instagram.com/muuulaaaaan',links:[['Spotify','https://open.spotify.com/artist/0OORgu1s7MwAgfckt9znnm'],['Apple Music','https://music.apple.com/mx/album/no-t-veo-single/6808378812']]},
+{id:'kaitukei',grp:'artista',n:'Kaitukei',rol:'Artista',img:IB+'7xx4bbJP/kaikai.webp',txt:'Artista del roster. El 19 de noviembre de 2026 lanza su EP Efecto Secundario.',ig:'https://www.instagram.com/kaikai.luv',links:[['Spotify','https://open.spotify.com/artist/6IL62O9sdkBkwQ2k7Zyl1n']]}];
+/* Equipo (no son artistas firmados). grp = título del grupo */
+const TEAM=[
+{id:'ibiwis-chk',grp:'Fundador y producción',n:'@ibiwis.chk',rol:'Producción · Fundador',img:IB+'gM4K3htq/5c07e44c-3f1e-4c8a-870a-b710b3070901.jpg',ig:'https://www.instagram.com/ibiwis.chk'},
+{id:'d3m-alt',grp:'Equipo creativo',n:'@d3m.alt',rol:'Diseño y desarrollo web',img:IB+'FkKGKspJ/ED698336-4241-43-DA-A032-9047-C82-E9-D41.jpg',txt:'Diseño y desarrollo web del sello.',ig:'https://www.instagram.com/d3m.alt'},
+{id:'tonyakayuk',grp:'Management',n:'@tonyakayuk',rol:'Manager',img:IB+'JRQqMhGQ/6517633a-aa11-4977-9312-36c29d47339b.jpg',ig:'https://www.instagram.com/tonyakayuk'}];
+const GRUPOS=[{k:'fundador',t:'Fundador · Producción'},{k:'artista',t:'Artistas'}];
 /* f = fecha ISO (opcional). g = sencillo | largo | prox */
 const LANZ=[
-{t:'Ibiwisland',a:'@ibiwis.chk',aid:'ibiwis-chk',tipo:'EP',g:'largo',f:'2026-12-18',img:'ibiwisland.jpg',links:[['Spotify','https://open.spotify.com/album/7khjiLvddwO7z1jcMpaM9p'],['Apple Music','https://music.apple.com/mx/album/ibiwisland-ep/6845622218']]},
+{t:'Ibiwisland',a:'@ibiwis.chk',aid:'ibiwis-chk',tipo:'EP',g:'largo',f:'2026-12-18',img:'ibiwisland-400.jpg',fb:'ibiwisland.jpg',links:[['Spotify','https://open.spotify.com/album/7khjiLvddwO7z1jcMpaM9p'],['Apple Music','https://music.apple.com/mx/album/ibiwisland-ep/6845622218']]},
 {t:'Efecto Secundario',a:'Kaitukei',aid:'kaitukei',tipo:'EP',g:'largo',f:'2026-11-19',img:'https://i.scdn.co/image/ab67616d0000b273d2a2070aef59d96580c84dc9',links:[['Spotify','https://open.spotify.com/album/2YWGHIcP9Iyv5E6zIF9ZgC']]},
 {t:'Sexy, Nasty and Pretty',a:'@ibiwis.chk',aid:'ibiwis-chk',tipo:'EP',g:'largo',f:'2026-06-22',img:IB+'xKH6ZtY5/ab67616d00001e02271b09212c0cf166ecf76a23.jpg',links:[['Spotify','https://open.spotify.com/album/072pnOuxiVKOgBcziZZob2'],['Apple Music','https://music.apple.com/mx/album/sexy-nasty-and-pretty-ep/6809551566']]},
 {t:'Sexy, Nasty and Pretty (Deluxe)',a:'@ibiwis.chk',aid:'ibiwis-chk',tipo:'Deluxe',g:'largo',f:'2026-10-09',img:IB+'Nd1Y6CGQ/3000x3000bb.jpg',links:[['Spotify','https://open.spotify.com/album/7leK357DE12fqFUjSInuSC'],['Apple Music','https://music.apple.com/mx/album/sexy-nasty-and-pretty-deluxe/6815563151']]},
@@ -226,66 +255,94 @@ const LANZ=[
 {t:'You Should Be W Him',a:'@ibiwis.chk',aid:'ibiwis-chk',tipo:'Sencillo',g:'sencillo',f: '2025-07-18',img:'https://i.ibb.co/N0mzPY6/Captura-de-pantalla-2026-11-05-163214.png',links:[['Spotify','https://open.spotify.com/track/4v1zRy1EFUj1WOLkdh0hdZ'],['Apple Music','https://music.apple.com/mx/album/you-should-be-w-him/1823096369?i=1823096370']]},
 {t:'No T Veo',a:'@inzxmnia!',aid:'inzxmnia',tipo:'Sencillo',g:'sencillo',f:'2026-09-03',img:'https://i.ibb.co/S4zH6sFh/316x316bb.webp',links:[['Apple Music','https://music.apple.com/mx/album/no-t-veo-single/6808378812']]}];
 /* Para anunciar un evento agrega: {f:'2027-01-15',t:'Nombre',lugar:'Lugar',url:'https://...'} */
-const EVENTOS=[{f:'2027-05-08',t:'Eazy Money Fest Vol. 3',lugar:'Niza 66, Col. Juárez, CDMX · 3:00 p. m.',url:'https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/'}];
+const EVENTOS=[{f:'2027-05-08',t:'Eazy Money Fest Vol. 3',lugar:'Niza 66, Col. Juárez, CDMX · 3:00 p. m.',destacado:true,url:'https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/'}];
 
 const $=id=>document.getElementById(id),M=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=f=>{if(!f)return'Fecha por anunciar';const p=f.split('-');return p[2]?+p[2]+' '+M[p[1]-1]+' '+p[0]:M[p[1]-1]+' '+p[0]};
-const ext=(l,c='btn')=>l.map(x=>`<a class="${c}" href="${x[1]}" target="_blank" rel="noopener noreferrer">${x[0]} ↗</a>`).join('');
+const ext=(l,c='btn',ctx='')=>l.map(x=>`<a class="${c}" href="${esc(x[1])}" target="_blank" rel="noopener noreferrer" aria-label="${esc(x[0]+(ctx?' · '+ctx:'')+' (se abre en otra pestaña)')}">${esc(x[0])} ↗</a>`).join('');
 const ini=n=>n.replace(/[^A-Za-z0-9]/g,'').slice(0,2).toUpperCase();
 $('yr').textContent=new Date().getFullYear();
 const tk=Array(5).fill('Eazy Money Records, El Dinero Fácil, O Como Quieras Llamarle ✳ Independent by nature ✳ No shortcuts ✳ Built from the ground up ✳ Built with intention ✳').join(' ');$('tk').innerHTML=`<div>${tk}</div><div>${tk}</div>`;
 
-// Roster
-$('ro').innerHTML=ARTISTAS.map((a,i)=>`<a class="ar rv" href="#artista-${a.id}" data-id="${a.id}" aria-label="Ver perfil de ${a.n}"><div class="ph">${ini(a.n)}${a.img?`<img src="${a.img}" alt="Retrato de ${a.n}" loading="lazy" onerror="this.remove()">`:''}<span class="n">0${i+1}</span></div><div class="t"><span class="mono">${a.rol}</span><h3>${a.n}</h3><p>${a.txt?a.txt.split('.')[0]+'.':'Perfil en construcción.'}</p></div></a>`).join('');
+/* Portadas: si una imagen falla (p. ej. falta ibiwisland.jpg en el repositorio) se muestra una portada de texto, sin inventar otra imagen */
+document.addEventListener('error',e=>{const i=e.target;if(i&&i.tagName==='IMG'&&i.classList.contains('cv')){if(i.dataset.fb&&!i.dataset.tried){i.dataset.tried='1';i.src=i.dataset.fb;return}const d=document.createElement('div');d.className='cv';d.setAttribute('aria-hidden','true');d.textContent=i.dataset.t||'';i.replaceWith(d)}},true);
+const cover=(r,lazy)=>r.img?`<img class="cv" src="${esc(r.img)}" data-t="${esc(r.t)}"${r.fb?` data-fb="${esc(r.fb)}"`:''} alt="Portada de ${esc(r.t)}" width="96" height="96" ${lazy?'loading="lazy" ':''}decoding="async">`:`<div class="cv" aria-hidden="true">${esc(r.t)}</div>`;
+const PERSONAS=ARTISTAS.concat(TEAM.filter(t=>!ARTISTAS.some(a=>a.id===t.id)));
 
-// Último lanzamiento (hero): el más reciente ya publicado con enlaces
+// Roster: solo artistas y fundador (el equipo técnico va en Equipo)
+let nro=0;
+$('ro').innerHTML=GRUPOS.map(g=>{const xs=ARTISTAS.filter(a=>a.grp===g.k);return xs.length?`<div class="grp"><h3 class="mono grp-t">${esc(g.t)}</h3><div class="roster">${xs.map(a=>{const i=nro++;return `<a class="ar rv" href="#artista-${esc(a.id)}" aria-label="Ver perfil de ${esc(a.n)}"><div class="ph">${ini(a.n)}${a.img?`<img src="${esc(a.img)}" alt="Retrato de ${esc(a.n)}" width="400" height="500" loading="lazy" decoding="async" onerror="this.remove()">`:''}<span class="n">0${i+1}</span></div><div class="t"><span class="mono">${esc(a.rol)}</span><h3>${esc(a.n)}</h3><p>${a.txt?esc(a.txt.split('.')[0])+'.':'Perfil en construcción.'}</p></div></a>`}).join('')}</div></div>`:''}).join('');
+
+// Equipo agrupado por función
+const tg=[...new Set(TEAM.map(t=>t.grp))];
+$('eq').innerHTML=tg.map(g=>`<div class="grp"><h3 class="mono grp-t">${esc(g)}</h3><div class="cr">${TEAM.filter(t=>t.grp===g).map(t=>`<article class="cc rv"><img src="${esc(t.img)}" alt="Foto de ${esc(t.n)}" width="110" height="110" loading="lazy" decoding="async" onerror="this.remove()"><div><span class="mono">${esc(t.rol)}</span><h3><a href="#artista-${esc(t.id)}">${esc(t.n)}</a></h3><a class="btn" href="${esc(t.ig)}" target="_blank" rel="noopener noreferrer" aria-label="Instagram de ${esc(t.n)} (se abre en otra pestaña)">Instagram ↗</a></div></article>`).join('')}</div></div>`).join('');
+
+// Último lanzamiento (hero)
 const hoy=new Date().toISOString().slice(0,10),ul=[...LANZ].filter(r=>r.g!=='prox'&&r.f&&r.f<=hoy&&r.links.length).sort((a,b)=>b.f.localeCompare(a.f))[0];
-if(ul)$('ult').innerHTML=`<article class="last">${ul.img?`<img class="cv" src="${ul.img}" alt="Portada de ${ul.t}" width="96" height="96">`:`<div class="cv" aria-hidden="true">${ul.t}</div>`}<div><span class="mono">Último lanzamiento · ${fmt(ul.f)}</span><h3>${ul.t}</h3><span class="mono">${ul.aid?`<a href="#artista-${ul.aid}">${ul.a}</a>`:ul.a}</span></div><div class="l">${ext(ul.links)}</div></article>`;
+if(ul)$('ult').innerHTML=`<article class="last">${cover(ul)}<div><span class="mono">Último lanzamiento · ${fmt(ul.f)}</span><p class="lt">${esc(ul.t)}</p><span class="mono">${ul.aid?`<a href="#artista-${esc(ul.aid)}">${esc(ul.a)}</a>`:esc(ul.a)}</span></div><div class="l">${ext(ul.links,'btn',ul.t)}</div></article>`;
 
 // Lanzamientos
 const ord=[...LANZ].sort((a,b)=>(a.g==='prox'?-1:b.g==='prox'?1:0)||(b.f?1:0)-(a.f?1:0)||(b.f||'').localeCompare(a.f||''));
-function relList(f){$('rl').innerHTML=ord.filter(r=>f==='all'||r.g===f).map(r=>`<article class="rel rv on${r.g==='prox'?' next':''}">${r.img?`<img class="cv" src="${r.img}" alt="Portada de ${r.t}" width="96" height="96" loading="lazy">`:`<div class="cv" aria-hidden="true">${r.t}</div>`}<div><span class="mono">${r.tipo} · ${r.fd||fmt(r.f)}</span><h3>${r.t}</h3><span class="mono">${r.aid?`<a href="#artista-${r.aid}">${r.a}</a>`:r.a}</span></div><div class="l">${r.links.length?ext(r.links):'<span class="mono">Enlaces próximamente</span>'}</div></article>`).join('')}
+function relList(f){$('rl').innerHTML=ord.filter(r=>f==='all'||r.g===f).map(r=>`<article class="rel rv on${r.g==='prox'?' next':''}">${cover(r,true)}<div><span class="mono">${esc(r.tipo)} · ${esc(r.fd||fmt(r.f))}</span><h3>${esc(r.t)}</h3><span class="mono">${r.aid?`<a href="#artista-${esc(r.aid)}">${esc(r.a)}</a>`:esc(r.a)}</span></div><div class="l">${r.links.length?ext(r.links,'btn',r.t):'<span class="mono">Enlaces próximamente</span>'}</div></article>`).join('')}
 relList('all');
 document.querySelector('.ch').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('.ch button').forEach(x=>x.setAttribute('aria-pressed',x===b));relList(b.dataset.f)});
-// Spotify real (carga bajo demanda)
-$('spb').onclick=function(){$('spg').innerHTML=['5ufve6sBmwqI10dD7fF6c7','0OORgu1s7MwAgfckt9znnm'].map(i=>`<iframe title="Spotify" loading="lazy" src="https://open.spotify.com/embed/artist/${i}" allow="encrypted-media; clipboard-write; fullscreen"></iframe>`).join('');this.remove()};
+// Spotify real (carga bajo demanda, un título único por reproductor)
+$('spb').onclick=function(){const L=[['5ufve6sBmwqI10dD7fF6c7','@ibiwis.chk'],['0OORgu1s7MwAgfckt9znnm','@inzxmnia!']];$('spg').innerHTML=L.map(x=>`<iframe title="Reproductor de Spotify: ${esc(x[1])}" loading="lazy" src="https://open.spotify.com/embed/artist/${x[0]}" allow="encrypted-media; clipboard-write; fullscreen"></iframe>`).join('');this.remove()};
 
 // Eventos
-$('ev').innerHTML=EVENTOS.length?EVENTOS.map(e=>`<div class="evi"><span class="mono">${fmt(e.f)}</span><div><h3 style="font:500 1.1rem var(--b)">${e.t}</h3><span class="mono">${e.lugar||''}</span></div>${e.url?`<a class="btn" href="${e.url}" target="_blank" rel="noopener noreferrer">Info ↗</a>`:''}</div>`).join(''):`<div class="ev rv"><span class="mono">Sin eventos confirmados</span><h3>Lo que viene</h3><p style="color:var(--g5);max-width:56ch">Festivales, presentaciones, colaboraciones, proyectos audiovisuales y convocatorias se anunciarán aquí. Síguenos en Instagram para enterarte primero.</p><div class="btns" style="margin-top:20px"><a class="btn p" href="https://www.instagram.com/eazymoneyrecords_" target="_blank" rel="noopener noreferrer">@eazymoneyrecords_ ↗</a></div></div>`;
+const LISTA=EVENTOS.filter(e=>!e.destacado); /* los eventos "destacado" ya tienen su tarjeta arriba */
+if(LISTA.length)$('ev').innerHTML=LISTA.map(e=>`<div class="evi"><span class="mono">${esc(fmt(e.f))}</span><div><h3 style="font:500 1.1rem var(--b)">${esc(e.t)}</h3><span class="mono">${esc(e.lugar||'')}</span></div>${e.url?`<a class="btn" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer" aria-label="Info de ${esc(e.t)} (se abre en otra pestaña)">Info ↗</a>`:''}</div>`).join('');
+else if(!EVENTOS.length)$('ev').innerHTML=`<div class="ev rv"><span class="mono">Sin eventos confirmados</span><h3>Lo que viene</h3><p style="color:var(--g5);max-width:56ch">Festivales, presentaciones, colaboraciones, proyectos audiovisuales y convocatorias se anunciarán aquí. Síguenos en Instagram para enterarte primero.</p><div class="btns" style="margin-top:20px"><a class="btn p" href="https://www.instagram.com/eazymoneyrecords_" target="_blank" rel="noopener noreferrer">@eazymoneyrecords_ ↗</a></div></div>`;
+else{$('ev').previousElementSibling.hidden=true}
 
 // Eazy Money Fest: publicación de Instagram bajo demanda
 $('igb').onclick=function(){const w=$('igw');this.disabled=true;w.innerHTML='<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DekoGi7jlL-/" data-instgrm-version="14" style="width:100%;margin:0;background:#fff"></blockquote>';
 if(window.instgrm){instgrm.Embeds.process();return}
 const sc=document.createElement('script');sc.src='https://www.instagram.com/embed.js';sc.async=true;sc.onerror=()=>{w.innerHTML='<span class="mono">No se pudo cargar. Ábrela en Instagram.</span>'};document.body.appendChild(sc)};
 
-// Perfiles (hash #artista-id)
-const dlg=$('pf');
-function perfil(id){const a=ARTISTAS.find(x=>x.id===id);if(!a)return;const rs=LANZ.filter(r=>r.aid===a.id);
-$('pb').innerHTML=`<div class="pf"><div class="ph">${ini(a.n)}${a.img?`<img src="${a.img}" alt="Retrato de ${a.n}" onerror="this.remove()">`:''}</div><div class="bd"><span class="mono">${a.rol}</span><h2>${a.n}</h2><p style="color:var(--g5)">${a.txt||'Perfil en construcción.'}</p><dl><dt>Géneros</dt><dd>Por confirmar</dd><dt>Lanzamientos</dt><dd>${rs.length?rs.map(r=>r.t).join('<br>'):'—'}</dd></dl><div class="btns">${ext(a.links)}${a.ig?`<a class="btn" href="${a.ig}" target="_blank" rel="noopener noreferrer">Instagram ↗</a>`:''}</div></div></div>`;
-if(!dlg.open)dlg.showModal()}
-const route=()=>{const h=location.hash;if(h.startsWith('#artista-'))perfil(h.slice(9));else if(dlg.open)dlg.close()};
+// Perfiles (hash #artista-id): título accesible, foco al abrir y al cerrar
+const dlg=$('pf');let foco=null;
+function perfil(id){const a=PERSONAS.find(x=>x.id===id);if(!a)return;const rs=LANZ.filter(r=>r.aid===a.id),artista=a.grp==='artista'||a.grp==='fundador',links=a.links||[];
+$('pb').innerHTML=`<div class="pf"><div class="ph">${ini(a.n)}${a.img?`<img src="${esc(a.img)}" alt="Retrato de ${esc(a.n)}" onerror="this.remove()">`:''}</div><div class="bd"><span class="mono">${esc(a.rol)}</span><h2 id="pf-t">${esc(a.n)}</h2><p style="color:var(--g5)">${esc(a.txt||'Perfil en construcción.')}</p>${artista||rs.length?`<dl>${artista?'<dt>Géneros</dt><dd>Por confirmar</dd>':''}<dt>Lanzamientos</dt><dd>${rs.length?rs.map(r=>esc(r.t)).join('<br>'):'—'}</dd></dl>`:''}<div class="btns">${ext(links,'btn',a.n)}${a.ig?`<a class="btn" href="${esc(a.ig)}" target="_blank" rel="noopener noreferrer" aria-label="Instagram de ${esc(a.n)} (se abre en otra pestaña)">Instagram ↗</a>`:''}</div></div></div>`;
+dlg.setAttribute('aria-labelledby','pf-t');
+if(!dlg.open){foco=document.activeElement;dlg.showModal()}$('px').focus()}
+const route=()=>{const h=location.hash;if(h.startsWith('#artista-'))perfil(decodeURIComponent(h.slice(9)));else if(dlg.open)dlg.close()};
 $('px').onclick=()=>dlg.close();
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
-dlg.addEventListener('close',()=>{if(location.hash.startsWith('#artista-'))history.replaceState(null,'',location.pathname+location.search)});
+dlg.addEventListener('close',()=>{if(location.hash.startsWith('#artista-'))history.replaceState(null,'',location.pathname+location.search);if(foco&&document.contains(foco)&&foco!==document.body)foco.focus();foco=null});
 addEventListener('hashchange',route);route();
+
+/* logo del encabezado: si ImgBB falló antes de que corriera el script, ocultarlo (el nombre se queda; el header mide 64 px fijos) */
+{const lg=$('lg');if(lg&&lg.complete&&!lg.naturalWidth)lg.style.display='none'}
 
 // Menú móvil
 const mb=$('mbtn'),mn=$('menu'),setM=o=>{mn.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Cerrar':'Menú'};
-mb.onclick=()=>setM(!mn.classList.contains('open'));mn.onclick=e=>{if(e.target.tagName==='A')setM(false)};addEventListener('keydown',e=>{if(e.key==='Escape')setM(false)});
+mb.onclick=()=>setM(!mn.classList.contains('open'));mn.onclick=e=>{if(e.target.tagName==='A')setM(false)};addEventListener('keydown',e=>{if(e.key==='Escape'&&mn.classList.contains('open')){setM(false);mb.focus()}});document.addEventListener('click',e=>{if(mn.classList.contains('open')&&!e.target.closest('header'))setM(false)});
 
 // Entrada + sección activa
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if('IntersectionObserver'in window&&!rm){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.1});document.querySelectorAll('.rv:not(.on)').forEach(e=>io.observe(e))}else document.querySelectorAll('.rv').forEach(e=>e.classList.add('on'));
 if('IntersectionObserver'in window){const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+x.target.id))}),{rootMargin:'-45% 0px -50% 0px'});document.querySelectorAll('main section[id]').forEach(s=>so.observe(s))}
 
-// Formulario
-const df=$('df'),fm=$('fm'),sb=$('sb'),msg=(c,t)=>{fm.className=c;fm.textContent=t};
-df.addEventListener('submit',async e=>{e.preventDefault();if(!df.reportValidity())return;
-const li=$('l');let v=li.value.trim();if(!/^https?:\/\//i.test(v))v='https://'+v;
-try{if(!new URL(v).hostname.includes('.'))throw 0}catch(_){msg('er','Revisa el link de tu track.');li.focus();return}
-li.value=v;sb.disabled=true;msg('','Enviando…');
-try{const r=await fetch(df.action,{method:'POST',body:new FormData(df),headers:{Accept:'application/json'}});if(!r.ok)throw 0;df.reset();msg('ok','¡Listo! Recibimos tu demo.')}
-catch(_){msg('er','No pudimos enviar tu demo. Intenta de nuevo en un momento.')}finally{sb.disabled=false}});
+// Formulario de demos (Formspree): éxito solo con confirmación del servidor
+const df=$('df'),fm=$('fm'),sb=$('sb'),msg=(c,t)=>{fm.className=c;fm.setAttribute('role',c==='er'?'alert':'status');fm.textContent=t};
+const okUrl=v=>{try{const u=new URL(v);return /^https?:$/.test(u.protocol)&&u.hostname.includes('.')&&!/\s/.test(v)}catch(_){return false}};
+const bad=(id,on)=>{$(id).closest('.f').classList.toggle('bad',on);$(id).setAttribute('aria-invalid',on?'true':'false')};
+['n','e','l'].forEach(i=>$(i).addEventListener('input',()=>bad(i,false)));
+let enviando=false;
+df.addEventListener('submit',async e=>{e.preventDefault();if(enviando)return;
+ let first=null;const chk=(id,ok)=>{bad(id,!ok);if(!ok&&!first)first=id};
+ chk('n',!!$('n').value.trim());chk('e',/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test($('e').value.trim()));
+ let v=$('l').value.trim();if(v&&!/^https?:\/\//i.test(v))v='https://'+v;const lok=!!v&&okUrl(v);chk('l',lok);if(lok)$('l').value=v;
+ if(first){msg('er','Revisa los campos marcados en rosa.');$(first).focus();return}
+ enviando=true;sb.disabled=true;sb.textContent='Enviando…';msg('','');
+ const ctl=new AbortController(),to=setTimeout(()=>ctl.abort(),15000);let ok=false,motivo='';
+ try{const r=await fetch(df.action,{method:'POST',body:new FormData(df),headers:{Accept:'application/json'},signal:ctl.signal});if(r.ok)ok=true;else{let j=null;try{j=await r.json()}catch(_){}motivo=(j&&j.errors&&j.errors[0]&&j.errors[0].message)||('El servidor respondió '+r.status+'.')}}
+ catch(err){motivo=err&&err.name==='AbortError'?'Tardó demasiado en responder.':'No hay conexión con el servidor.'}
+ clearTimeout(to);enviando=false;sb.disabled=false;sb.textContent='Enviar demo ↗';
+ if(ok){df.reset();msg('ok','¡Listo! Recibimos tu demo.')}
+ else{msg('er','No pudimos enviar tu demo. '+motivo+' Tus datos siguen aquí: intenta de nuevo o escríbenos a eazymoneyrec@gmail.com.');fm.focus()}});
 </script>
 </body>
 </html>

@@ -42,6 +42,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.88);backdrop-f
 .nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;font:400 1.15rem var(--d);letter-spacing:.06em;text-transform:uppercase}
 .logo img{width:34px;height:34px;object-fit:cover;filter:grayscale(1) contrast(1.1)}
+nav{display:flex;align-items:center;gap:clamp(12px,2vw,28px)}
 nav ul{display:flex;gap:clamp(14px,2.2vw,32px);list-style:none;padding:0}
 nav a{text-decoration:none;font:400 .75rem var(--m);letter-spacing:.1em;text-transform:uppercase;color:var(--g5);padding:6px 0;border-bottom:1px solid transparent;transition:.2s}
 nav a:hover,nav a[aria-current]{color:var(--w);border-color:var(--neon)}
@@ -64,6 +65,13 @@ h1 .g{position:relative;display:inline-block}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:11px 18px;border:1px solid var(--g3);background:none;text-decoration:none;font:500 .74rem var(--m);letter-spacing:.1em;text-transform:uppercase;transition:.2s}
 .btn:hover{border-color:var(--neon);background:var(--g1)}
 .btn.p{background:var(--w);color:var(--bg);border-color:var(--w)}.btn.p:hover{background:var(--neon);border-color:var(--neon)}
+.btn.cta{background:var(--neon);color:#fff;border-color:var(--neon);font-size:.85rem;font-weight:600;padding:14px 24px;min-height:52px;box-shadow:0 0 24px rgba(168,85,247,.45)}
+.btn.cta:hover{background:#9333ea;border-color:#9333ea}
+.nav-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;background:var(--neon);color:#fff;text-decoration:none;font:600 .74rem var(--m);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;box-shadow:0 0 18px rgba(168,85,247,.4)}
+.nav-cta:hover{background:#9333ea}
+.hero-cta{margin:0 0 28px;align-items:center}
+.hero-cta .btn{min-height:52px}
+@media(max-width:640px){.nav-cta{padding:9px 12px;font-size:.66rem}.logo{font-size:.95rem;gap:8px}.logo img{width:28px;height:28px}.hero{padding-top:28px}.hero-cta .btn.cta{width:100%}}
 .btn:disabled{opacity:.5;cursor:wait}
 .tick{overflow:hidden;border-block:1px solid var(--g2);background:var(--g1)}
 .tk{display:flex;width:max-content;animation:tk 50s linear infinite}
@@ -176,7 +184,7 @@ header{backdrop-filter:none;background:var(--bg)}
 <header><div class="wrap nav">
 <a class="logo" href="#inicio" aria-label="Eazy Money Records, inicio"><img id="lg" src="https://i.ibb.co/907TsVF/AF875-DFB-FA38-4-C28-873-F-EBE202-C606-CF.jpg" alt="Logotipo de Eazy Money Records" width="34" height="34" onerror="this.style.display='none'"><span>Eazy Money Records</span></a>
 <nav aria-label="Principal"><button id="mbtn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
-<ul id="menu"><li><a href="#roster">Roster</a></li><li><a href="#lanzamientos">Lanzamientos</a></li><li><a href="#sello">Sello</a></li><li><a href="#eventos">Eventos</a></li><li><a href="#equipo">Equipo</a></li><li><a href="#demos">Demos</a></li></ul></nav>
+<ul id="menu"><li><a href="#roster">Roster</a></li><li><a href="#lanzamientos">Lanzamientos</a></li><li><a href="#sello">Sello</a></li><li><a href="#eventos">Eventos</a></li><li><a href="#equipo">Equipo</a></li><li><a href="#demos">Demos</a></li></ul><a class="nav-cta" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/#registro" target="_blank" rel="noopener noreferrer">Quiero tocar ↗<span class="sr"> en el Eazy Money Fest Vol. 3, registro sin costo (abre otra pestaña)</span></a></nav>
 </div></header>
 <div class="bar mono"><div class="wrap"><span><b>Nuevo</b> · Ibiwisland EP — @ibiwis.chk · Ya disponible</span><a href="https://www.instagram.com/eazymoneyrecords_" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></div>
 <main id="main">
@@ -185,8 +193,8 @@ header{backdrop-filter:none;background:var(--bg)}
 <div class="hero-grid"><h1 aria-label="Eazy Money Records"><span class="g" data-t="Eazy">Eazy</span><span>Money</span><span class="o">Records</span></h1>
 <div class="meta mono"><span>Independent sound</span><span>Est. 2026</span><span>CDMX / MX</span><span>&lt;3$</span></div></div>
 <p class="lead">Eazy Money Records es un sello independiente y colectivo creativo underground de CDMX, enfocado en plugg, trap alternativo y propuestas experimentales. No es una disquera corporativa: es una comunidad en construcción para artistas emergentes con identidad propia, donde importan la música, la identidad, la comunidad y el desarrollo artístico.</p>
+<div class="btns hero-cta"><a class="btn cta" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/#registro" target="_blank" rel="noopener noreferrer">Quiero tocar en el Fest ↗<span class="sr"> (registro de artistas sin costo, abre otra pestaña)</span></a><a class="btn p" href="#demos">Manda tu demo</a><a class="btn" href="#roster">Ver roster ↘</a></div>
 <p class="intro-links">Explora el <a href="#roster">roster y los perfiles de artistas de Eazy Money Records</a>, escucha los <a href="#lanzamientos">lanzamientos del sello</a>, conoce el <a href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/" target="_blank" rel="noopener noreferrer">Eazy Money Fest Vol. 3 y su convocatoria sin costo para artistas</a> o crea música en <a href="https://zpmpg4whh4-ux.github.io/eazy-lab/" target="_blank" rel="noopener noreferrer">EAZY LAB, el DAW web gratuito del ecosistema</a> — un proyecto tecnológico separado del sello. Si tienes un proyecto, <a href="#demos">envía tu demo a Eazy Money Records</a>.</p>
-<div class="btns"><a class="btn p" href="#roster">Ver roster ↘</a><a class="btn" href="#lanzamientos">Lanzamientos</a><a class="btn" href="#demos">Enviar demo</a></div>
 <div id="ult"></div>
 </div></section>
 <noscript><section style="padding:32px 0"><div class="wrap"><p class="mono" style="margin-bottom:12px">Esta página necesita JavaScript para mostrar el roster, los lanzamientos y el formulario de demos. Mientras tanto:</p><p class="btns"><a class="btn" href="https://open.spotify.com/artist/5ufve6sBmwqI10dD7fF6c7">@ibiwis.chk · Spotify</a><a class="btn" href="https://open.spotify.com/artist/0OORgu1s7MwAgfckt9znnm">@inzxmnia! · Spotify</a><a class="btn" href="https://open.spotify.com/artist/6IL62O9sdkBkwQ2k7Zyl1n">Kaitukei · Spotify</a><a class="btn" href="https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/">Eazy Money Fest Vol. 3</a><a class="btn" href="https://www.instagram.com/eazymoneyrecords_">Instagram</a><a class="btn" href="mailto:eazymoneyrec@gmail.com">eazymoneyrec@gmail.com</a></p></div></section></noscript>

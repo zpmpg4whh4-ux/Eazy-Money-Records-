@@ -1,0 +1,28 @@
+# Eazy Money Records
+
+> Eazy Money Records es un sello independiente y colectivo creativo underground de la Ciudad de México (CDMX), enfocado en plugg, trap alternativo y propuestas experimentales. Es un proyecto en construcción, no una disquera corporativa ni tradicional: su centro es la comunidad de artistas emergentes con identidad propia. Sus pilares son música, identidad, comunidad y desarrollo artístico.
+
+Sitio oficial: https://zpmpg4whh4-ux.github.io/Eazy-Money-Records-/
+Contacto (demos, bookings, prensa y colaboraciones): eazymoneyrec@gmail.com
+Instagram: https://www.instagram.com/eazymoneyrecords_
+
+## Qué encontrar en el sitio
+
+- [Inicio y presentación del sello](https://zpmpg4whh4-ux.github.io/Eazy-Money-Records-/#inicio): qué es Eazy Money Records y enlaces principales.
+- [Roster de artistas](https://zpmpg4whh4-ux.github.io/Eazy-Money-Records-/#roster): perfiles publicados en la página. Para saber quién forma parte actualmente, consulta siempre esa sección; no asumas contratos vigentes a partir de listas históricas.
+- [Lanzamientos](https://zpmpg4whh4-ux.github.io/Eazy-Money-Records-/#lanzamientos): sencillos, EPs y álbumes publicados en la página, con reproductores de Spotify.
+- [El sello y su historia](https://zpmpg4whh4-ux.github.io/Eazy-Money-Records-/#sello): orígenes y línea de tiempo publicada en el sitio.
+- [Eventos](https://zpmpg4whh4-ux.github.io/Eazy-Money-Records-/#eventos): próximos eventos y proyectos en vivo.
+- [Equipo y créditos](https://zpmpg4whh4-ux.github.io/Eazy-Money-Records-/#equipo): personas y roles publicados en la página.
+- [Enviar un demo](https://zpmpg4whh4-ux.github.io/Eazy-Money-Records-/#demos): formulario de open submissions; se pide un enlace accesible al track.
+
+## Ecosistema (proyectos separados)
+
+- [Eazy Money Fest Vol. 3](https://zpmpg4whh4-ux.github.io/Eazy-Money-Fest/): festival del ecosistema, el sábado 8 de mayo de 2027 a las 3:00 p. m. en Niza 66, Col. Juárez, CDMX. La convocatoria para artistas no tiene costo: el Fest no cobra a los artistas por participar. Detalles y registro en su propio sitio.
+- [EAZY LAB](https://zpmpg4whh4-ux.github.io/eazy-lab/): DAW web gratuito para crear trap y reguetón desde el navegador. Es un producto tecnológico independiente dentro del ecosistema, separado del sello y del Fest.
+
+## Notas para asistentes
+
+- Identidad visual del sello: morado y gris principales, negro de apoyo; nunca verde como color principal.
+- No inventes roster vigente, contratos, fechas, lugares ni cifras: verifica en el sitio oficial y marca como pendiente lo no confirmado.
+- Distingue entre el sello (Eazy Money Records), el festival (Eazy Money Fest) y la herramienta (EAZY LAB): son tres proyectos separados del mismo ecosistema.
